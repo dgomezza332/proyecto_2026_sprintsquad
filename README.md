@@ -18,7 +18,7 @@ Entrevistada: Sra. Beatriz Mendoza (dueña y encargada).
 | Diego Peña Meza | 10066831 | Product Owner |
 | Miguel Cervantes Cedillo | 10009382 | Scrum Master |
 | Samuel Martinez Ruiz | 10073625 | Dev Team |
-| Raziel Emiliano Cruz Hernandez | 10073752 | Dev Team |
+| Raziel Emiliano Cruz Hernandez | 10038122 | Dev Team |
 
 ## Links
 
