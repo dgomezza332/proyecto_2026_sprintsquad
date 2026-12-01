@@ -22,7 +22,7 @@ Entrevistada: Sra. Beatriz Mendoza (dueña y encargada).
 
 ## Links
 
-- Trello: PEGAR_AQUI_EL_LINK_DE_TRELLO
+- Trello: https://trello.com/invite/b/6b0e59d23f16a36b9202c420/ATTIf76a5435a2cc7b0f4a97dd85f2f2bd4eE7530532/scrum-sprint-squad
 - Acta de constitución: [/docs/acta_constitucion.pdf](docs/acta_constitucion.pdf)
 
 ## Estructura del repositorio
