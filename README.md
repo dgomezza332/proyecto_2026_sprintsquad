@@ -2,7 +2,7 @@
 
 ## MiPyME
 
-**Papelería y Copias "El Platero"**
+**Papelería y Copias El Platero**
 Comercio al por menor: papelería, copias, impresiones, engargolados y recargas.
 Av. Los Plateros 13, Taxco de Alarcón.
 Entrevistada: Sra. Beatriz Mendoza (dueña y encargada).
